@@ -5,3 +5,7 @@ node_modules/
 .env*.example
 .env*.local
 .env
+backend/.env
+frontend/.env
+*.env
+.env
