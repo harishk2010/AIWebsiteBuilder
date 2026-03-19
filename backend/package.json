@@ -1,5 +1,5 @@
 {
-  "name": "ai-builder-backend",
+  "name": "ai-builder-backend-v2",
   "version": "2.0.0",
   "scripts": {
     "dev": "ts-node-dev --respawn --transpile-only src/server.ts",
